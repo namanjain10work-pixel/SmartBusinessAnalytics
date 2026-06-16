@@ -1,6 +1,26 @@
 # Smart Business Analytics Dashboard
 
-A complete business analytics application built using PostgreSQL, FastAPI, and Streamlit.
+A complete Business Analytics application built using PostgreSQL, FastAPI and Streamlit.
+
+---
+
+## Features
+
+ Total Revenue Analytics
+
+ Top Customers Analysis
+
+ Top Products Analysis
+
+ Revenue By Category
+
+ Employee Performance Analysis
+
+ FastAPI REST APIs
+
+ Interactive Streamlit Dashboard
+
+---
 
 ## Tech Stack
 
@@ -10,28 +30,52 @@ A complete business analytics application built using PostgreSQL, FastAPI, and S
 - Pandas
 - Psycopg2
 
-## Features
+---
 
-- Total Revenue Analytics
-- Top Customers
-- Top Products
-- Revenue By Category
-- Employee Performance Dashboard
-- Interactive Charts
-- REST APIs with FastAPI
-- Swagger Documentation
+## Dashboard Screenshots
 
-## Project Architecture
+### Dashboard Overview
+
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+---
+
+### Top Products Analytics
+
+![Top Products](screenshots/Top_Products_analytics-charts.png)
+
+---
+
+### Revenue By Category
+
+![Revenue Category](screenshots/Revenue_by_Category_analytics-charts.png)
+
+---
+
+### Employee Performance
+
+![Employee Performance](screenshots/Employee_performance.png)
+
+---
+
+### FastAPI Swagger Documentation
+
+![FastAPI Docs](screenshots/fastapi-docs.png)
+
+---
+
+## System Architecture
 
 PostgreSQL Database
-↓
 FastAPI Backend
-↓
 REST APIs
-↓
 Streamlit Dashboard
 
-## APIs
+---
+
+## API Endpoints
+
+### Analytics
 
 - GET /revenue
 - GET /top-customers
@@ -39,16 +83,19 @@ Streamlit Dashboard
 - GET /revenue-by-category
 - GET /employee-performance
 
-## Dashboard Preview
+### Customer Operations
 
-Displays:
+- GET /customers/{customer_id}
+- POST /customers
 
-- Revenue KPI
-- Customer Analytics
-- Product Analytics
-- Category Analytics
-- Employee Performance
+### Product Operations
+
+- GET /products
+
+---
 
 ## Author
 
 Naman Jain
+
+GitHub: @namanjain10work-pixel
